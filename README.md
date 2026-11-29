@@ -1,3 +1,5 @@
+I plan on updating this readme.md soon, many of this is outdated.
+
 English:
 
 > My name is pcbcat. I’m a hardware enthusiast and developer, although I almost never code because I’m busy and not very good at it...
